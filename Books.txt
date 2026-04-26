@@ -1,0 +1,398 @@
+33
+
+Hamlet
+William Shakespeare
+Tragedy
+A Danish prince is driven to madness after his father’s death, as he seeks revenge against his uncle who has taken the throne and married his mother.
+4.3
+2
+Chris
+Deep and philosophical, but sometimes feels overly complex and slow.
+4
+Diana
+A powerful tragedy with unforgettable characters and themes of revenge and indecision.
+5
+Pride and Prejudice
+Jane Austen
+Romance
+Elizabeth Bennet navigates love, class, and misunderstanding with the proud Mr. Darcy in a witty social satire of 19th-century England.
+4.3
+2
+Alice
+Loved the witty dialogue and Elizabeth’s character growth.
+5
+Mark
+A bit slow at times, but the romance is timeless.
+4
+Fahrenheit 451
+Ray Bradbury
+Dystopian
+A fireman who burns books begins to question a society that forbids reading and independent thought.
+4
+2
+John
+A powerful message about censorship that still feels relevant.
+5
+Elena
+Interesting ideas, but I struggled to connect with the characters.
+3
+Romeo and Juliet
+William Shakespeare
+Tragedy
+Two young lovers from feuding families fall into a doomed romance that ends in tragedy.
+3.7
+2
+Chris
+Beautiful language, but the story feels rushed.
+3
+Diana
+A tragic love story that never gets old.
+4
+It
+Stephen King
+Horror
+A group of children confronts an ancient evil that returns every 27 years in the form of a killer clown.
+4.2
+2
+Paul
+Terrifying and emotional at the same time.
+5
+Sara
+Too long, but the characters are unforgettable.
+4
+To Kill a Mockingbird
+Harper Lee
+Historical Fiction
+A young girl grows up in the racially divided American South while her father defends an innocent Black man.
+4.3
+2
+Liam
+A deeply moving story about justice and empathy.
+5
+Nina
+Important themes, though pacing is a bit uneven.
+4
+The Hunger Games
+Suzanne Collins
+Dystopian
+A girl volunteers for a televised death match where children fight for survival in a dystopian future.
+4.3
+2
+Alice
+Fast-paced and gripping from start to finish.
+5
+Mark
+Great concept, but predictable at times.
+4
+Rich Dad Poor Dad
+Robert T. Kiyosaki
+Personal Finance
+A comparison of two financial mindsets that explores wealth-building and financial independence.
+4.1
+2
+John
+Changed the way I think about money.
+5
+Elena
+Some ideas feel repetitive, but still useful.
+3
+1984
+George Orwell
+Dystopian
+A man living under constant surveillance in a totalitarian state begins to rebel against the system.
+4.2
+2
+Chris
+Chilling and incredibly relevant even today.
+5
+Diana
+Very dark, but an important read.
+4
+The Great Gatsby
+F. Scott Fitzgerald
+Fiction
+A mysterious millionaire’s obsession with a lost love reveals the emptiness of wealth and the American Dream.
+3.9
+2
+Paul
+Beautiful writing, but not very engaging.
+3
+Sara
+A sharp critique of wealth and illusion.
+4
+Moby-Dick
+Herman Melville
+Adventure
+A captain’s obsessive hunt for a legendary white whale becomes a journey into madness and fate.
+3.5
+2
+Liam
+Deep and philosophical, but hard to get through.
+3
+Nina
+Loved the symbolism, though it drags at times.
+4
+The Catcher in the Rye
+J.D. Salinger
+Coming-of-Age
+A teenage boy wanders New York City struggling with alienation, identity, and growing up.
+3.8
+2
+Alice
+Relatable and raw portrayal of adolescence.
+4
+Mark
+Holden can be annoying, but the story is honest.
+3
+The Hobbit
+J.R.R. Tolkien
+Fantasy
+A reluctant hobbit joins a quest to reclaim a stolen treasure guarded by a dragon.
+4.3
+2
+John
+A fun and magical adventure.
+5
+Elena
+Great world-building, but a bit simple.
+4
+The Lord of the Rings
+J.R.R. Tolkien
+Fantasy
+A young hobbit must destroy a powerful ring while a fellowship battles the forces of darkness.
+4.5
+2
+Chris
+An epic masterpiece with incredible depth.
+5
+Diana
+Amazing story, but very detailed and slow.
+4
+The Alchemist
+Paulo Coelho
+Philosophy
+A shepherd journeys across the world in search of treasure and discovers his true purpose.
+3.9
+2
+Paul
+Inspiring and easy to read.
+4
+Sara
+Too simplistic for my taste.
+3
+The Book Thief
+Markus Zusak
+Historical Fiction
+A girl in Nazi Germany finds comfort in stealing books while Death narrates her story.
+4.4
+2
+Liam
+Heartbreaking and beautifully written.
+5
+Nina
+Unique narration, but sometimes slow.
+4
+The Fault in Our Stars
+John Green
+Young Adult
+Two teenagers with cancer fall in love while searching for meaning in limited time.
+4.1
+2
+Alice
+Emotional and memorable love story.
+5
+Mark
+A bit overly sentimental, but still good.
+4
+Brave New World
+Aldous Huxley
+Dystopian
+A future society maintains stability through genetic engineering and emotional control.
+3.9
+2
+John
+Thought-provoking and disturbing.
+5
+Elena
+Interesting ideas, but less engaging than expected.
+3
+Animal Farm
+George Orwell
+Political Fiction
+Farm animals overthrow humans but soon face a new tyranny led by their own kind.
+3.9
+2
+Chris
+Simple yet powerful political message.
+5
+Diana
+Great satire, but very straightforward.
+4
+Jane Eyre
+Charlotte Brontë
+Romance
+An orphan becomes a governess and falls in love with a mysterious and troubled man.
+4.1
+2
+Paul
+Strong heroine and emotional depth.
+5
+Sara
+A bit long, but worth it.
+4
+Wuthering Heights
+Emily Brontë
+Romance
+A passionate and destructive love story unfolds across generations on the Yorkshire moors.
+3.9
+2
+Liam
+Dark and intense, not for everyone.
+4
+Nina
+Compelling but emotionally exhausting.
+3
+The Chronicles of Narnia
+C.S. Lewis
+Fantasy
+Children discover a magical world where they become part of an epic battle between good and evil.
+4.3
+2
+Alice
+Magical and full of wonder.
+5
+Mark
+Great for younger readers, slightly simple.
+4
+The Giver
+Lois Lowry
+Dystopian
+A boy in a seemingly perfect society discovers the dark truth behind its controlled existence.
+4.1
+2
+John
+A powerful and thought-provoking story.
+5
+Elena
+Short but very impactful.
+4
+Fourth Wing
+Rebecca Yarros
+Fantasy / Romance
+A fragile girl enters a deadly dragon-rider academy where survival, secrets, and romance collide.
+4.6
+2
+Alice
+Addictive and fast-paced, I couldn’t put it down. The dragons and romance were amazing.
+5
+Mark
+Fun but a bit overhyped—some clichés and predictable moments.
+4
+Iron Flame
+Rebecca Yarros
+Fantasy / Romance
+As war intensifies, Violet faces deeper secrets and greater dangers in the dragon rider world.
+4.4
+2
+John
+Even more intense than the first book, with great twists.
+5
+Elena
+Entertaining, but felt a bit too long and dramatic at times.
+4
+A Court of Silver Flames
+Sarah J. Maas
+Fantasy / Romance
+A broken warrior finds healing, strength, and love while training for a new purpose.
+4.3
+2
+Chris
+Loved Nesta’s character development and emotional depth.
+5
+Diana
+Great story, but slower pacing compared to earlier books.
+4
+The Invisible Life of Addie LaRue
+V.E. Schwab
+Fantasy / Fiction
+A woman cursed to be forgotten by everyone she meets lives across centuries searching for meaning.
+4.2
+2
+Paul
+Beautiful writing and a unique concept.
+5
+Sara
+Interesting idea, but it dragged in the middle.
+3
+Lessons in Chemistry
+Bonnie Garmus
+Fiction
+A female chemist in the 1960s becomes a TV cooking star while challenging gender expectations.
+4.4
+2
+Liam
+Smart, funny, and empowering.
+5
+Nina
+Great message, though slightly exaggerated at times.
+4
+Tomorrow, and Tomorrow, and Tomorrow
+Gabrielle Zevin
+Fiction
+Two friends build a video game empire while navigating love, ambition, and creative conflict.
+4.3
+2
+Alice
+A beautiful story about friendship and creativity.
+5
+Mark
+Interesting but not as emotional as I expected.
+4
+The Midnight Library
+Matt Haig
+Fantasy / Philosophy
+A woman explores alternate versions of her life to understand regret, choices, and meaning.
+4.1
+2
+John
+Thought-provoking and comforting.
+5
+Elena
+Good concept, but repetitive at times.
+3
+Verity
+Colleen Hoover
+Thriller / Romance
+A writer uncovers disturbing secrets while finishing another author’s unfinished manuscript.
+4.3
+2
+Chris
+Twisted and impossible to put down.
+5
+Diana
+Very gripping, but the ending is controversial.
+4
+The Seven Husbands of Evelyn Hugo
+Taylor Jenkins Reid
+Historical Fiction
+A Hollywood icon reveals her scandalous life story filled with ambition, love, and sacrifice.
+4.5
+2
+Paul
+Compelling and emotional storytelling.
+5
+Sara
+Loved the character, though some parts felt predictable.
+4
+Project Hail Mary
+Andy Weir
+Science Fiction
+A lone astronaut wakes up in space with no memory and must save humanity using science and friendship.
+4.5
+2
+Liam
+Smart, funny, and incredibly engaging.
+5
+Nina
+Great science, but a bit technical at times.
+4

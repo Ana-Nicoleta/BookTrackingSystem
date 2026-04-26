@@ -2,10 +2,10 @@
 #include <string>
 #include <vector>
 #include <iostream>
-#include "Book.h"
 #include "Account.h"
 using namespace std;
 
+class Book;
 class Author : public Account {
     string fullname;
     string bio;
@@ -27,4 +27,14 @@ public:
     string getfullname() const;
     void setfullname(string fullname);
     string getType() const;
+    string getPassword() const;
+    string getUsername() const;
+    vector<Book> getCollection()const;
+
+    void addNewBook(vector <Book*> books);
+    void addBook(vector <Book*> books);
+    void createAppAccount(const vector<Account*> accounts,vector <Book*> books);
+    Account* login(const vector<Account*> accounts);
+    void viewProfile();
+
 };

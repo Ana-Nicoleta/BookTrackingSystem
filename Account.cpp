@@ -2,7 +2,7 @@
 
 using namespace std;
 
-int Account::noAccounts=0;
+int Account::noAccounts = 0;
 
 Account :: Account():id(++noAccounts) {
     username="N/A";
@@ -75,5 +75,10 @@ void Account:: deserializare(istream& in)  {
     getline(in,username);
     getline(in, email);
     getline(in, password);
-    in.ignore();
+}
+string Account::getEmail() const {
+    return email;
+}
+string Account::getUser() const {
+    return username;
 }

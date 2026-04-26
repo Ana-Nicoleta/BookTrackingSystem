@@ -2,6 +2,7 @@
 #include <string>
 #include <vector>
 #include <iostream>
+#include "Book.h"
 using namespace std;
 
 class Account {
@@ -24,5 +25,12 @@ public:
     virtual void serializare(ostream& out) const;
     virtual void deserializare(istream& in) ;
 
+    string getEmail() const;
+    string getUser() const;
+
+
     virtual string getType() const = 0;
+    virtual void createAppAccount(const vector<Account*> accounts,vector<Book*> books) =0;
+    virtual Account* login(const vector<Account*> accounts)=0;
+    virtual void viewProfile()=0;
 };

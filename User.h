@@ -27,4 +27,13 @@ public:
     void deserializare(istream& in) ;
 
     string getType() const;
+    string getPassword() const;
+    string getUsername() const;
+
+    void createAppAccount(const vector<Account*> accounts,vector<Book*> books);
+    Account* login(const vector<Account*> accounts);
+    void addBookToWTR(const vector<Book*> boopossibleBooks) ;
+    void updateCurrentBook(const vector<Book*> possibleBooks);
+    void addBookToR(const vector<Book*> possibleBooks);
+    void viewProfile();
 };
